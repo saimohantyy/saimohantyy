@@ -7,8 +7,8 @@ I build enterprise platforms by day and small products of my own the rest of the
 ## 🔭 Currently building
 
 - **[2026 Wrapped](https://saimohantyy.github.io/2026-wrapped/)** — your year in one card: 3 wins, 1 lesson, 1 word for 2027, plus a New Year gift card they tap to unwrap. Pure frontend, no sign-up.
-- **Instagram Saved Cleaner** — Chrome extension for bulk-unsaving saved posts, live on the Chrome Web Store.
-- **EliteFabric** — a tailor and custom-clothing marketplace (Angular + .NET API on Azure), in active development.
+- **[Instagram Saved Cleaner](https://chromewebstore.google.com/detail/pmacbanamgdmjflgkikibkeehljlaimb)** — Chrome extension for bulk-unsaving saved posts, live on the Chrome Web Store.
+- **[EliteFabric](https://elitefabric.in)** — a tailor and custom-clothing marketplace (Angular + .NET API on Azure), in active development.
 
 ## 🛠️ What I work with
 
