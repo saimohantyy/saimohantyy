@@ -1,12 +1,12 @@
 # Hi, I'm Sai Mohanty 👋
 
-**Senior Software Engineer @ Chetu** · .NET · GenAI · Cloud & DevOps · Cofounder, FrontierX
+**Senior Software Engineer @ Chetu** · .NET · GenAI · Cloud & DevOps
 
 I build enterprise platforms with .NET, Angular and Azure, and ship small products of my own on the side. Lately that means GenAI features, MCP servers and browser agents in production, not just in demos.
 
 ## 🔭 Currently building
 
-- <strong><a href="https://chromewebstore.google.com/detail/pmacbanamgdmjflgkikibkeehljlaimb" target="_blank" rel="noopener noreferrer">Instagram Saved Cleaner</a></strong> — Chrome extension for bulk-unsaving saved Instagram posts, live on the Chrome Web Store with 570+ users.
+- <strong><a href="https://chromewebstore.google.com/detail/pmacbanamgdmjflgkikibkeehljlaimb" target="_blank" rel="noopener noreferrer">Instagram Saved Cleaner</a></strong> — bulk-unsave saved Instagram posts, live on the Chrome Web Store with 570+ users, now also as an <a href="https://github.com/saimohantyy/instagram-saved-cleaner-android" target="_blank" rel="noopener noreferrer">Android app</a>.
 - <strong><a href="https://elitefabric.in" target="_blank" rel="noopener noreferrer">EliteFabric</a></strong> — a tailor and custom-clothing marketplace, live at elitefabric.in (Angular + .NET API on Azure), in active development.
 - <strong><a href="https://saimohantyy.github.io/2026-wrapped/" target="_blank" rel="noopener noreferrer">2026 Wrapped</a></strong> — your year in one card: 3 wins, 1 lesson, 1 word for 2027, plus an Insta Wrapped story and a New Year gift card they tap to unwrap. Pure frontend, no sign-up.
 
